@@ -43,7 +43,7 @@ export const caseStudies: CaseStudy[] = [
       "Internet banking for members, plus field apps for mobile bankers and auditors, on a platform used by 70+ institutions.",
     stack: ["Flutter", "Dart", "Backend APIs", "Payments"],
     tint: "#FF8A1F",
-    metric: { value: "3", label: "institutions live on Google Play" },
+    metric: { value: "4", label: "institutions live on Google Play" },
     status: "Live",
     problem:
       "Customers of credit unions and microfinance institutions needed to manage their accounts from a phone. Their staff needed to collect deposits and audit accounts in the field, away from a branch.",
@@ -61,13 +61,14 @@ export const caseStudies: CaseStudy[] = [
       body: "Mobile bankers and auditors often work where the network is weak. Instead of depending on a live connection, the field apps download the institution's branches, staff and customers before work starts, record each entry against a working date on the device, and export the day's records to the server in one confirmed step. A sync screen shows exactly what is still waiting to upload, so staff can see nothing has been left behind.",
     },
     result: [
-      "Internet Banking is approved and live on Google Play for three institutions: Kenco, Independent Microfinance and Startup Co-operative.",
+      "Internet Banking is approved and live on Google Play for four institutions: Kenco, Independent Microfinance, Startup Co-operative and Asankranman Microfinance.",
       "The Sikasoft platform is used by 70+ institutions, each serving 5,000 to 40,000 customers.",
     ],
     links: [
       { label: "Kenco on Google Play", href: "https://play.google.com/store/apps/details?id=com.sikasoft.kenco" },
       { label: "Independent Microfinance on Google Play", href: "https://play.google.com/store/apps/details?id=com.sikasoft.independent" },
       { label: "Startup Co-operative on Google Play", href: "https://play.google.com/store/apps/details?id=com.sikasoft.startcoo" },
+      { label: "Asankranman Microfinance on Google Play", href: "https://play.google.com/store/apps/details?id=com.sikasoft.asanco" },
       { label: "sikasoftonline.net", href: "https://sikasoftonline.net/" },
     ],
     gallery: [
@@ -277,6 +278,19 @@ export const moreWork: MoreItem[] = [
     links: [],
     note: "Pre-launch",
     caseStudy: "radi-app",
+  },
+  {
+    name: "Sikasoft Internet Banking",
+    kind: "Mobile app",
+    blurb: "Member banking app: deposits, withdrawals, top-ups, bills and loans. Sole developer.",
+    links: [
+      { label: "Kenco", href: "https://play.google.com/store/apps/details?id=com.sikasoft.kenco" },
+      { label: "Independent", href: "https://play.google.com/store/apps/details?id=com.sikasoft.independent" },
+      { label: "Startup Co-op", href: "https://play.google.com/store/apps/details?id=com.sikasoft.startcoo" },
+      { label: "Asankranman", href: "https://play.google.com/store/apps/details?id=com.sikasoft.asanco" },
+    ],
+    note: "Live on Google Play for 4 institutions",
+    caseStudy: "sikasoft-banking",
   },
   {
     name: "Piyata Beauty",

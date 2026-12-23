@@ -10,7 +10,7 @@ export const profile = {
   location: "Takoradi, Ghana",
   timezone: "Africa/Accra", // UTC+0 all year
   intro:
-    "I build mobile, web and payment systems from design to launch. My work includes a banking app live on Google Play for three institutions, and a financial platform used by 70+ institutions in Ghana.",
+    "I build mobile, web and payment systems from design to launch. My work includes a banking app live on Google Play for four institutions, and a financial platform used by 70+ institutions in Ghana.",
   coreStack: ["Flutter", "PHP", "Node.js", "Firebase", "MySQL", "SQL Server"],
   about: [
     "I'm a software engineer in Ghana with a BSc in Information Technology from the University of Cape Coast. I lead a team of three at Duapa Werkspace, where we build software for clients. I have also helped train 200+ people in digital skills.",
@@ -45,7 +45,7 @@ export const mailtoLink = (subject?: string, body?: string) => {
 
 export const stats = [
   { value: "70+", label: "financial institutions on the Sikasoft platform" },
-  { value: "3", label: "banking apps live on Google Play" },
+  { value: "4", label: "banking apps live on Google Play" },
   { value: "8,000+", label: "transactions through AgyeduKay POS" },
   { value: "200+", label: "people trained in digital skills" },
 ] as const;
